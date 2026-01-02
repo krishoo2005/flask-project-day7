@@ -1,5 +1,5 @@
 #Flask Project – Day 7 
-
+ local host url = http://127.0.0.1:5000
 My first Flask web application built while learning Python, Flask, and AWS.
 
  Tech Stack
